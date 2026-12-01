@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "9b9c70330ab40c8c60f52e6377dbee73b949dd5d8cc17641b0d65aca41fb511a",
     "CITATION.cff": "ec346021d4745535220bff4fb1655bb407e1c4eaccee1468aadab28a2fae9101",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "77f782a32e9e95cc44c2d8680b3b4ee5fe8a9a180c3c0a488ba475f2eab9b607",
+    "README.md": "899c7759efe5581c0ab861556b9700ff7dbce3ba52d421392ac97fee1ca1d681",
     "formalization/nodes.json": "a28bf070214b4d0f5b4c30fb696f6a32e2d72d71b11151f3e525264540345054",
     "manuscript/li-poon-sze-p2/README.md": "69f3af4252d659b4ca29274805df519b0ecd0e530b316feec74fe090b7b4092b",
     "manuscript/li-poon-sze-p2/manifest.json": "8d5dbed747d3f2e9d6386c41cbb19e4200f914d6061eb3370e4dbd1c98bde8ed",
@@ -36,5 +36,5 @@
     "paper.pdf": "de580ae84bb4768c5f16ed6375b057e05a3d7c47c188dc587f18d9fc9062e09d",
     "source.archive": "497b92e2579b2c3a7b8ad2df6725b552d681c7cc69c2a16f2b780205f00ed5cd"
   },
-  "snapshot_identity": "9c7cafd8d422951fb07ac0c22a1587b888fa578793534be406d9ce7228b82107"
+  "snapshot_identity": "4493869a16764e779c562eb172a5f1364d1f788388f0e189fb76ebbc5d894e9a"
 }

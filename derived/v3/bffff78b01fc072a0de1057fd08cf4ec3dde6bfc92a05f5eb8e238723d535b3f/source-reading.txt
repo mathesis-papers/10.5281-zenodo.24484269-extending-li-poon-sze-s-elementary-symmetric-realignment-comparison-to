@@ -1,0 +1,437 @@
+       Extending Li–Poon–Sze’s elementary-symmetric
+         realignment comparison to unequal dimensions
+                      Haobo Ma                                       Wenlin Zhang
+              ChronoAI Pte Ltd, Singapore              National University of Singapore
+                                                        ChronoAI Pte Ltd, Singapore
+
+                                      November 16, 2026
+
+
+                                              Abstract
+         Extending Li–Poon–Sze’s equal-dimensional answer (2011, Theorem 2.4), we answer
+     yes to their open problem (P2), arXiv:1103.2499v2, p. 4, for every 2 ≤ m < n and
+     2 ≤ ℓ ≤ m2 , by combining a covariance bound with explicit positive block states. The
+     maximal degree-ℓ elementary symmetric function of realignment singular values over
+     separable states is strictly smaller than its maximum over states satisfying the realign-
+     ment criterion. The original question is Lupo–Aniello–Scardicchio (2008), Section 6,
+     p. 15, item (ii). One matrix works simultaneously at every nontrivial degree, and small
+     white-noise mixtures give full-rank examples strictly inside the realignment constraint.
+
+
+1    The question and the answer
+Li, Poon and Sze formulate two open problems, (P1) and (P2), in [2, p. 4]. Their wording
+for (P2) is “To determine if B   eℓ (m, n) > Bℓ (m, n).” The comparison is between separable
+states and states allowed by the computable cross-norm or realignment (CCNR) criterion.
+They prove equality in equal dimensions [2, Theorem 2.4]. We prove strict inequality in
+every unequal dimension pair. The original question is item (ii) in [1, Section 6, p. 15]; its
+notation (d, D) corresponds to (m2 , n2 ) here.
+    A density matrix on Cm ⊗ Cn is a positive semideﬁnite mn × mn matrix of trace one.
+It is separable if it is a ﬁnite convex combination of product density matrices. In product
+bases, deﬁne the m2 × n2 realignment by
+
+                                   R(ρ)(i,j),(a,b) = ρ(i,a),(j,b) .
+                                                                                                       P
+Write s1 ≥ · · · ≥ sk ≥ 0 for its k = m2 singular values, including zeros, and ∥R(ρ)∥1 =               j sj
+for its trace norm. For a nonnegative vector s, let
+                                                  X
+                                   eℓ (s) =                sj1 · · · sjℓ .
+                                              j1 <···<jℓ
+
+Following [2], write Bℓ (m, n) for the maximum of this function over separable states and
+eℓ (m, n) for its maximum over density matrices satisfying ∥R(ρ)∥1 ≤ 1. These maxima exist:
+B
+both state sets are compact in ﬁnite dimensions, and the spectral function is continuous.
+    For 0 ≤ x ≤ 1, put bx = (1 − x)/(k − 1) and
+                           !                  !
+                      k−1 ℓ      k − 1 ℓ−1                                   q
+         Fk,ℓ (x) =       bx + x       b ,                      δ =1−            (1 − 1/m)(1 − 1/n).       (1)
+                       ℓ         ℓ−1 x
+
+A binomial coeﬃcient is zero when its lower index exceeds its upper index.
+
+                                                   1
+Theorem 1. Let 2 ≤ m < n, k = m2 , and 2 ≤ ℓ ≤ k. Deﬁne
+                                 √
+                                
+                                                           n < m3 − m,
+                                1/ mn, √
+                           a=       1/(m m2 − 1),           m3 − m ≤ n < m 3 ,               (2)
+                                
+                                
+                                1/m2 ,                     n ≥ m3 .
+
+There is a density matrix ρ with realignment singular values (a, ba , . . . , ba ) and trace norm
+one. Moreover,
+                                                                    eℓ (m, n).
+                   Bℓ (m, n) ≤ Fk,ℓ (δ) < Fk,ℓ (a) = eℓ (s(R(ρ))) ≤ B                        (3)
+
+The same ρ works for every ℓ = 2, . . . , m2 .
+
+    The density-matrix family and the low- and high-dimensional constructions are due to
+Li–Poon–Sze [2, proof of Theorem 2.3]. The covariance estimate used below is due to Zhang,
+Zhang, Zhang and Guo [3, Theorem 1]. The combination gives an explicit separable upper
+bound and a strictly larger attainable value. In the middle range, an occupied tensor block
+with a zero complement supplies the needed witness. Related elementary-symmetric bounds
+appear in Peled, Te’eni, Carmi and Cohen’s correlation-minor framework [4, Theorem 1],
+with a ﬁlter-normal-form hypothesis. The bound below applies directly to all separable
+states; it diﬀers from their proposed extension of that bound beyond ﬁlter normal form.
+    Aniello and Lupo [5, Section 4, pp. 6–8] also formulate the question of stricter elementary-
+symmetric bounds independent of CCNR; the unequal-dimensional witnesses here answer
+that question aﬃrmatively. Gittsovich, Gühne, Hyllus and Eisert [6, Proposition IV.2 and
+Remark IV.3] recover the covariance estimate from their covariance-matrix criterion. Their
+reduced correlation block bound (Proposition IV.4) concerns deletion of the identity row
+and column; the tail bound below instead concerns the full realignment spectrum. The
+multipartite correlation-minor bounds of Lenny et al. [7, Theorems 1–4] retain ﬁlter-normal-
+form or strong ﬁlter-normal-form assumptions.
+    Deside, Kala and Cerf [8, Appendix D, equations (D23)–(D35)] use elementary symmetric
+functions through Newton identities in a diﬀerent family of realignment-moment criteria.
+Their comparison is between singular moments and weak moments of the realigned operator;
+combined with the CCNR inequality it gives necessary separability conditions. Here the
+comparison is between two constrained maxima, and the witnesses satisfy CCNR while
+exceeding every higher-degree separable proﬁle bound.
+
+
+2    A separable spectral bound
+Lemma 2. For a separable state σ, its realignment singular values satisfy
+
+                    X
+                    k                  X
+                                       k            q
+                          sj ≤ 1,            sj ≤       (1 − 1/m)(1 − 1/n) = 1 − δ.
+                    j=1                j=2
+                   P                                        P
+Proof. Write σ = h ph Ah ⊗ Bh , where ph ≥ 0, h ph = 1, and Ah , Bh are density matrices.
+          P                    P
+Let A = h ph Ah and B = h ph Bh be the marginals. Use row vectorization, written as
+a column vec(·). The trace norm of xy T is ∥x∥2 ∥y∥2 , also for complex vectors. Thus the
+triangle inequality and Tr A2h , Tr Bh2 ≤ 1 give the ﬁrst bound. Also,
+                                                    X
+                 R(σ) − vec(A) vec(B)T =                ph vec(Ah − A) vec(Bh − B)T .
+                                                    h
+
+
+
+
+                                                        2
+Cauchy–Schwarz gives
+                                           s                              X                          
+                                                X
+             ∥R(σ − A ⊗ B)∥1 ≤                       ph Tr A2h − Tr A2             ph Tr Bh2 − Tr B 2
+                                                 h                             h
+                                           q
+                                       ≤       (1 − Tr A2 )(1 − Tr B 2 ).
+This is the covariance estimate in [3, Theorem 1]. For any rectangular matrix C and rank-
+at-most-one matrix D, sj+1 (C) ≤ sj (C − D): in the min–max formula for singular val-
+ues, intersect a test subspace with ker D, losing at most one dimension. Summing gives
+P
+  j≥2 sj (C) ≤ ∥C − D∥1 . Apply this with D = vec(A) vec(B) . Finally, the eigenvalues of
+                                                              T
+
+a density matrix of order m sum to one, so Cauchy–Schwarz gives Tr A2 ≥ 1/m; similarly
+Tr B 2 ≥ 1/n.
+                                            P                      P
+Lemma 3. If s1 ≥ · · · ≥ sk ≥ 0, j sj ≤ 1, and j≥2 sj ≤ 1 − δ, where 1/k < δ < 1, then
+eℓ (s) ≤ Fk,ℓ (δ) for 2 ≤ ℓ ≤ k. The function Fk,ℓ is strictly decreasing on [1/k, 1).
+                                                                 P
+Proof. Increase the ﬁrst coordinate to x = 1 − j≥2 sj ≥ δ. Every elementary symmetric
+function is coordinatewise nondecreasing. For a ﬁxed tail sum, replacing two tail coordinates
+u, v by their mean preserves the terms linear in u, v and increases their product by (u −
+v)2 /4. Its coeﬃcient is the nonnegative elementary symmetric function of degree ℓ − 2 in the
+remaining coordinates. Successive averaging, and continuity, therefore bound the resulting
+vector by the equal-tail value Fk,ℓ (x). Direct diﬀerentiation yields
+                                                                   !
+                                  ′         ℓ − 1 k − 1 ℓ−2
+                                 Fk,ℓ (x) =             b (bx − x).
+                                            k−1 ℓ−1 x
+This is negative for 1/k < x < 1. The endpoint x = 1 follows by continuity.
+    For the dimensions of Theorem 1, δ < 1, and
+                                                  q                   1   1
+                                   δ >1−              1 − 1/m >         ≥ 2.                                (4)
+                                                                     2m  m
+                                                         p
+The middle inequality follows by squaring 1 − 1/m < 1 − 1/(2m); both sides are nonneg-
+ative. Lemmas 2 and 3 prove the ﬁrst inequality in (3).
+
+
+3    Positive witnesses and their complete spectra
+Split Bob’s space as (Cm ⊗ Cq ) ⊕ Cr . Let P and Q be the projections onto these summands.
+For h = 1, . . . , q, set
+            X
+            m                                     X
+                                                  q
+     Ωh =         |i⟩ ⊗ (|i⟩ ⊗ |h⟩),       E=          |Ωh ⟩⟨Ωh |,      ρ(t, u, v) = tE + Im ⊗ (uP + vQ).
+            i=1                                  h=1
+For t, u, v ≥ 0 this matrix is positive semideﬁnite, and
+                                           Tr ρ = mq(t + mu) + mrv.                                         (5)
+Let d = vec(Im ), so d∗ d = m. Writing C = R(ρ), direct multiplication gives
+                   CC ∗ = µIm2 + νdd∗ ,                µ = qt2 ,       ν = q(2tu + mu2 ) + rv 2 .           (6)
+For completeness, an occupied entry in column ((a, p), (b, h)) is δph (tδia δjb + uδij δab ) in row
+(i, j); an unused entry in column (a, b) is vδij δab , and mixed entries vanish. The tt, tu, uu,
+and vv products are respectively qt2 I, 2qtu dd∗ , qmu2 dd∗ , and rv 2 dd∗ , which proves (6). Its
+eigenvalues are
+                   µ   (k − 1 times),             µ + mν = q(t + mu)2 + mrv 2              (once).          (7)
+
+                                                             3
+The range m < n < m3 − m.          Write n = mq + r, 0 ≤ r < m, and put
+                     1           1−a            b                   b
+              a= √      ,   b=          ,   t= √ ,      u = a2 −    √ ,     v = a2 .
+                     mn          m2 − 1          q                 m q
+
+Here 1 ≤ q ≤ m2 − 2. We check u ≥ 0 rather than assuming positivity from the desired
+spectrum. Let K = m2 −2. The convex quadratic g(z) = [m(z +1)−1]2 −m4 z is nonpositive
+for 1 ≤ z ≤ K: g(1) ≤ 0 because 2m − 1 ≤ m2 , while
+
+               −g(K) = 2m3 − m2 − 2m − 1 ≥ 3m2 − 2m − 1 > 0               (m ≥ 2).
+                                          √
+Since n ≤ m(q + 1) − 1, this proves n ≤ m2 q. Consequently
+                                            r
+                                     n          n
+                                     √ −           ≤ m2 − 1.
+                                      q         mq
+
+Multiplying out the deﬁnition of u shows that this inequality is exactly u ≥ 0. Also t, v ≥ 0
+and t + mu = ma2 . Equations (5)–(7), with mna2 = 1, now give Tr ρ = 1, µ = b2 , and
+µ + mν = a2 .
+
+Supported blocks. More generally, suppose 1 ≤ q ≤ m2 and mq ≤ n. Take r = n − mq
+and use
+                    1            1−a                b                    b
+               a= √ , b= 2             , t = √ , u = a2 − √ , v = 0.
+                  m q           m −1                  q                m q
+                                                                       √
+The condition u ≥ 0 is equivalent to b ≤ a, which follows from q ≤ m. Again (5)–(7) give
+trace one and squared singular values a2 , b2 , . . . , b2 , using m2 qa2 = 1. In the middle range
+of (2), take q = m2 − 1; in the last range take q = m2 . The latter gives a = b = 1/m2 ,
+u = v = 0, and t = 1/m3 . In all ranges the trace norm is a + (m2 − 1)b = 1.
+
+The strict comparison. In the ﬁrst range, a ≥ 1/m2 , and a < δ follows from
+                  √                             √      √
+                 ( mn − 1)2 − (m − 1)(n − 1) = ( n − m)2 > 0.
+       √                                  p                 √
+Indeed mn−1 > 0, so this is equivalent to √ (m − 1)(n − 1) < mn−1. For the supported
+middle range, a > 1/m2 . If m ≥ 3, then m2 − 1 > 2, so a < 1/(2m) < δ by (4). For
+m = 2, the exact comparisons
+                                    1   7       1
+                                    √ <    <1− √ <δ
+                                   2 3  24       2
+follow by squaring positive quantities: 144 < 147 and 288 < 289. For the last range,
+a = 1/m2 < δ already follows from (4). Thus 1/k ≤ a < δ < 1 in all three cases. Lemma 3
+gives Fk,ℓ (δ) < Fk,ℓ (a), completing the proof of Theorem 1.
+
+Corollary 4. For each 2 ≤ m < n there is an entangled state satisfying CCNR whose degree-
+ℓ realignment elementary symmetric function exceeds the separable maximum simultaneously
+                                                        e1 (m, n) = 1.
+for all ℓ = 2, . . . , m2 . For degree one, B1 (m, n) = B
+
+Proof. Use Theorem 1; separability would contradict any one of its strict inequalities. For
+degree one CCNR gives the upper bound one, attained by a pure product state.
+
+
+
+
+                                                 4
+4    Sibling questions and consequences
+The answer to (P2) has a complete dimension dichotomy. Some associated extremal formulas
+were already obtained in the posing papers; the following statements separate those formulas
+from the unequal-dimensional separation.
+Corollary 5. For m, n ≥ 2 and 2 ≤ ℓ ≤ min(m, n)2 , the answer to (P2) is yes exactly when
+m ̸= n. If m = n, then
+                                   eℓ (m, m) = Fk,ℓ (1/m),
+                       Bℓ (m, m) = B                                     k = m2 .
+
+In particular, the exact values at m = n = 2 and degrees 1, 2, 3, 4 are 1, 1/3, 5/108, 1/432.
+Proof. Swapping the two tensor factors transposes the realignment, up to permutations,
+and hence preserves its singular values. Thus Theorem 1 covers both unequal orders. For
+equal dimensions, the tail bound has δ = 1/m and gives Bℓ ≤ Fk,ℓ (1/m). For every density
+                                                 √                √                √
+matrix, testing its realignment against vec(Im )/ m and vec(In )/ n gives s1 ≥ 1/ mn.
+                                                 P
+Consequently, in equal dimensions, CCNR gives j≥2 sj ≤ 1 − 1/m, and Lemma 3 bounds
+Beℓ by the same value. The separable state
+
+                                 Im2 + |Ω⟩⟨Ω|              X
+                                                           m
+                                              ,       Ω=         |ii⟩,
+                                  m(m + 1)                 i=1
+
+attains it: it is the uniform unit-vector average of |u⟩⟨u|⊗|ū⟩⟨ū|, and its realignment spectrum
+is 1/m, 1/(m(m + 1)), . . . , 1/(m(m + 1)). The averaging identity follows from E[ui ūj ūa ub ] =
+(δij δab + δia δjb )/(m(m + 1)). An average belongs to the compact convex hull of product
+states. This recovers Li–Poon–Sze’s Theorem 2.4, including the two-qubit values estimated
+in [1, Table 1]. Degree one is Corollary 4.
+                                                                                          k −ℓ
+Corollary 6. Let 2 ≤ m ≤ n and 2 ≤ ℓ ≤ k = m2 . The naive CCNR upper bound                ℓ k   is
+                                                            √
+attained if and only if n ≥ m3 . For n < m3 , writing α = 1/ mn gives
+                                                            !
+                                eℓ (m, n) ≤ Fk,ℓ (α) <     k −ℓ
+                                B                            k .
+                                                           ℓ
+                                                            P
+Proof. Averaging all coordinates under the constraint   sj ≤ 1 gives the naive bound. If
+n < m3 , then s1 ≥ α > 1/k as above, so the tail sum is at most 1 − α. Apply Lemma 3;
+strict monotonicity compares α to 1/k. If n ≥ m3 , the uniform witness in the proof of
+Theorem 1 attains the bound. The strict side recovers [1, Proposition 4], whose condition
+D < d3 becomes n < m3 ; the attained side is [2, Theorem 2.3].
+
+     For the exact-maxima question (P1), Li–Poon–Sze already prove [2, Theorem 2.3]
+                                     (        √
+                         e            Fk,ℓ (1/ mn), m ≤ n ≤ m3 − m/2,
+                        Bℓ (m, n) = k −ℓ                                                    (8)
+                                        ℓ k ,          n ≥ m3 .
+                                                                            √             √
+In particular, at (m, n) = (2, 3) our bound gives Bℓ (2, 3) ≤ F4,ℓ (1 − 1/ 3) < F4,ℓ (1/ 6) =
+Beℓ (2, 3). This proves the strict comparison suggested by [1, Table 2], without assigning exact
+values to that table’s numerical separable maxima. For the exceptional case highlighted in
+[2, p. 9], the supported witness gives the explicit bracket
+                                      √              √                           √
+                                                            eℓ (3, 26) ≤ F9,ℓ (1/ 78).
+             Bℓ (3, 26) ≤ F9,ℓ (1 − 5/ 39) < F9,ℓ (1/ 72) ≤ B
+
+The exact CCNR maximum in m3 −m/2 < n < m3 , and exact unequal-dimensional separable
+maxima, are not determined by these bounds.
+
+                                                  5
+Corollary 7. In every unequal dimension pair there are positive deﬁnite density matrices
+with ∥R(ρ)∥1 < 1 and eℓ (s(R(ρ))) > Bℓ (m, n) simultaneously for all 2 ≤ ℓ ≤ min(m, n)2 .
+More precisely, for m < n, take the witness of Theorem 1 and put
+
+                                      1       1 − Fk,ℓ (δ)/Fk,ℓ (a)
+                               ε0 =      min                        > 0.
+                                      2 2≤ℓ≤k           ℓ
+
+Every ρε = (1 − ε)ρ + εImn /(mn) with 0 < ε ≤ ε0 has these properties.
+
+Proof. The least eigenvalue is at least ε/(mn) > 0, and convexity gives
+                                                    √
+                              ∥R(ρε )∥1 ≤ 1 − ε + ε/ mn < 1.
+
+Substitute tε = (1 − ε)t, uε = (1 − ε)u + ε/(mn), and vε = (1 − ε)v + ε/(mn) in (6). Using
+t + mu = ma2 , the realignment singular values are
+                 q
+          aε =       (1 − ε)2 a2 + (2ε − ε2 )/(mn),        bε = (1 − ε)ba   (k − 1 times).
+
+For the main construction the formula uses mna2 = 1; for the supported construction it uses
+rv = 0 and m2 qa2 = 1. Thus aε ≥ (1−ε)a, so coordinatewise monotonicity and homogeneity
+give
+                eℓ (s(R(ρε ))) ≥ (1 − ε)ℓ Fk,ℓ (a) ≥ (1 − ℓε)Fk,ℓ (a) > Fk,ℓ (δ).
+The last inequality follows from the deﬁnition of ε0 ; the middle one is Bernoulli’s inequality.
+Apply Theorem 1.
+
+    The same states give a channel consequence of [1, Section 5, equations (38)–(43)]. A
+channel is a completely positive trace-preserving linear map between matrix spaces; it is
+entanglement breaking if its action on one part of any bipartite state always gives a separable
+state.
+
+Corollary 8. For every 2 ≤ m < n there is a channel Φ : Mm (C) → Mn (C) which is not
+entanglement breaking, although its Hilbert–Schmidt matrix has singular-value sum at most
+m. At every degree 2 ≤ ℓ ≤ m2 , its elementary symmetric value exceeds the upper bound
+mℓ Fm2 ,ℓ (δ) valid for entanglement-breaking channels. The sum can be made strictly smaller
+than m, with a positive deﬁnite normalized Choi matrix.
+
+Proof. For each block state above, TrB ρ = [q(t + mu) + rv]Im = Im /m. Thus Φ(X) =
+m TrA [(X T ⊗ In )ρ] is a channel with normalized Choi matrix ρ. Its Hilbert–Schmidt matrix
+is mR(ρ)T , so its singular values are m times those of R(ρ). An entanglement-breaking
+channel has separable normalized Choi matrix; Lemma 2 and Lemma 3 give the stated
+upper bound. Theorem 1 and Corollary 7 give the strict comparisons and the positive
+deﬁnite variant.
+
+
+5    Coverage and mathematical evidence
+
+Source item                                     Coverage
+Li–Poon–Sze, p. 4 (P2), unequal dimensions      Answered: yes. Theorem 1, in both tensor orders; one
+                                                witness for all nontrivial degrees.
+Li–Poon–Sze (P2), equal dimensions              Answered: no. Reproved; prior proof Li–Poon–Sze
+                                                (2011), Theorem 2.4. Corollary 5.
+
+
+
+                                                   6
+Source item                                   Coverage
+Lupo–Aniello–Scardicchio, Section 6(ii),      Answered: yes in unequal dimensions; no in equal
+p. 15                                         dimensions.
+Aniello–Lupo, Section 4, p. 8, independent    Answered: yes in unequal dimensions, by Theorem 1;
+stricter bounds                               the equal-dimensional obstruction is Corollary 5.
+Lupo–Aniello–Scardicchio, Section 8, p. 18,   Proved in every unequal dimension pair, by Theo-
+conjecture on existence of strengthened in-   rem 1.
+dependent criteria
+Lupo–Aniello–Scardicchio, Proposition 4,      Reproved; prior proof Lupo–Aniello–Scardicchio
+naive upper bound                             (2008) for n < m3 ; Li–Poon–Sze (2011) for n ≥ m3 .
+                                              Corollary 6.
+Lupo–Aniello–Scardicchio, Tables 1–2          Table 1 values: reproved, prior proof Li–Poon–Sze
+                                              (2011). Table 2 strict comparison: proved; exact sep-
+                                              arable values not covered.
+Li–Poon–Sze      (P1);       Lupo–Aniello–    Prior proof cited for (8); exact remaining CCNR max-
+Scardicchio Section 6(i)                      ima and unequal-dimensional separable maxima not
+                                              covered.
+Li–Poon–Sze, p. 9, (3, 26)                    Explicit bracket above; the exact maximum not cov-
+                                              ered.
+Peled et al., Theorem 1 and its proposed      FNF bound: prior proof cited. Removing FNF from
+unrestricted extension                        that stronger bound: not covered.
+Full rank and strict CCNR inequality          Not posed in the primary source; proved, Corollary 7.
+Lupo–Aniello–Scardicchio, Section 5, chan-    Not posed as an existence question there; proved con-
+nel formulation                               sequence, Corollary 8.
+
+
+    Theorem 1 and the corollaries have written proofs above; (8) is a cited prior result. The
+accompanying verify.py checks exact trace and realignment row-Gram identities, polyno-
+mial identities, and rational interval comparisons for the listed block-state and white-noise
+examples. Its ﬁnite ranges and interval precision are speciﬁed in verification.json.
+    At the pinned source revision, the declaration LiPoonSzeP2.result states, for each
+m, n, ℓ in the theorem’s ranges, the existence of an actual complex density matrix sat-
+isfying CCNR and exceeding a common upper bound for every separable state’s degree-
+ℓ value. Its quantiﬁers are ∀m, n, ℓ ∃ρ. The same ﬁle’s main_witness (n < m3 − m),
+supported_witness (1 ≤ q ≤ m2 , mq ≤ n), and uniform_witness (n ≥ m3 ) specify the
+three spectra independently of ℓ; the written argument assembles one simultaneous witness.
+The deﬁnitions of realign, singularVector, esymmSV, and the separable proﬁle bound are
+in RealignmentSchurBound.lean: separable_esymm_bound gives eℓ ≤ Fk,ℓ (δ). The co-
+variance and marginal-purity tail inequalities in CorrelationMinorNormCovariance.lean
+are actual_covariance_nuclear and correlation_tail_purity; they concern correlation
+matrices in orthonormal Hermitian bases, which have the realignment singular values. The
+full-rank white-noise extension, channel consequence and equal-dimensional averaging argu-
+ment are written proofs here, separate from those declarations.
+
+
+References
+[1] C. Lupo, P. Aniello and A. Scardicchio, Bipartite quantum systems: on the realignment
+    criterion and beyond, J. Phys. A: Math. Theor. 41 (2008), 415301. doi:10.1088/1751-
+    8113/41/41/415301; arXiv:0802.2019v2.
+
+[2] C.-K. Li, Y.-T. Poon and N.-S. Sze, A note on the realignment criterion,
+    J. Phys. A: Math. Theor. 44 (2011), 315304. doi:10.1088/1751-8113/44/31/315304;
+    arXiv:1103.2499v2.
+
+
+                                                 7
+[3] C.-J. Zhang, Y.-S. Zhang, S. Zhang and G.-C. Guo, Entanglement detection beyond the
+    computable cross-norm or realignment criterion, Phys. Rev. A 77 (2008), 060301(R).
+    doi:10.1103/PhysRevA.77.060301; arXiv:0709.3766v6.
+
+[4] B. Y. Peled, A. Te’eni, A. Carmi and E. Cohen, Correlation minor norms, entanglement
+    detection and discord, Scientiﬁc Reports 11 (2021), 2849. doi:10.1038/s41598-021-82303-
+    3; arXiv:2005.12079.
+
+[5] P. Aniello and C. Lupo, On the relation between Schmidt coeﬃcients and entan-
+    glement, Open Syst. Inf. Dyn. 16 (2009), 127–143. doi:10.1142/S1230161209000104;
+    arXiv:0812.4167v1.
+
+[6] O. Gittsovich, O. Gühne, P. Hyllus and J. Eisert, Unifying several separability con-
+    ditions using the covariance matrix criterion, Phys. Rev. A 78 (2008), 052319.
+    doi:10.1103/PhysRevA.78.052319; arXiv:0803.0757v3.
+
+[7] R. Lenny, A. Te’eni, B. Y. Peled, A. Carmi and E. Cohen, Multipartite entangle-
+    ment detection via correlation minor norm, Quantum Inf. Process. 22 (2023), 292.
+    doi:10.1007/s11128-023-04046-6; arXiv:2302.00650v1.
+
+[8] S. Deside, V. Kala and N. J. Cerf, Entanglement detection from moments of the realigned
+    state: application to continuous-variable quantum systems, arXiv:2611.17021v1 (2026).
+
+© 2026 Haobo Ma and Wenlin Zhang. Licensed under Creative Commons Attribution 4.0 Interna-
+tional (CC BY 4.0).
+
+
+
+
+                                            8
+
